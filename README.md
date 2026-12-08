@@ -9,6 +9,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aek-seif-el-islem-rahmani/)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=ResearchGate&logoColor=white)](https://www.researchgate.net/profile/Abdelkader-Seif-El-Islem-Rahmani)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=ZxpseiwAAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-5459-2339)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://aekrahmani.netlify.app)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a.e.k426rahmani@gmail.com)
 
@@ -43,13 +45,13 @@ Research focus: generative AI, autonomous and self-improving agents, adaptive mu
 
 | Publication | Venue | Status |
 |---|---|---|
-| Retention-Augmented Voice Assistant: A Lightweight Architecture for Stateful Interaction with Comprehensive Evaluation and Privacy-Preserving Design | SPECOM'25 (International) | ✅ Accepted |
-| Characterizing Stochastic Self-Improvement in Autonomous LLM Agents | NCMAI'26 (National) | ✅ Accepted |
-| MIND-META: A Monitoring-Based Adaptive Strategy for Non-Stationary Multi-Agent Collaboration | NCIIT'26, University of Saida (National) | ✅ Accepted |
-| MIND-META: A Monitoring-Based Adaptive Strategy for Non-Stationary Multi-Agent Collaboration — An Extended Evaluation | NCMCS 2026 (National) | ✅ Accepted |
-| Arabic Dialect Identification on Social Media: A Review of Datasets, Models, and Emerging Trends | NCIIT'26 (National) | ✅ Accepted |
-| Semantic Annotation of Arabic Text: A Pipeline-Centric Review | NCIIT'26 (National) | ✅ Accepted |
-| A Comparative Empirical Study of Arabic Lemmatization Tools: CAMeL Tools, Farasa, and Stanza | NCMCS 2026 (National) | ✅ Accepted |
+| Retention-Augmented Voice Assistant: A Lightweight Architecture for Stateful Interaction with Comprehensive Evaluation and Privacy-Preserving Design | SPECOM'25 (International) | ✅ Published |
+| Characterizing Stochastic Self-Improvement in Autonomous LLM Agents | NCMAI'26 (National) | ✅ Published |
+| MIND-META: A Monitoring-Based Adaptive Strategy for Non-Stationary Multi-Agent Collaboration | NCIIT'26, University of Saida (National) | ✅ Published |
+| MIND-META: A Monitoring-Based Adaptive Strategy for Non-Stationary Multi-Agent Collaboration — An Extended Evaluation | NCMCS 2026 (National) | ✅ Published |
+| Arabic Dialect Identification on Social Media: A Review of Datasets, Models, and Emerging Trends | NCIIT'26 (National) | ✅ Published |
+| Semantic Annotation of Arabic Text: A Pipeline-Centric Review | NCIIT'26 (National) | ✅ Published |
+| A Comparative Empirical Study of Arabic Lemmatization Tools: CAMeL Tools, Farasa, and Stanza | NCMCS 2026 (National) | ✅ Published |
 
 ### Conference Abstracts (International)
 
@@ -59,7 +61,7 @@ Research focus: generative AI, autonomous and self-improving agents, adaptive mu
 
 *Three journal manuscripts are in preparation (C³-Agent; expanded Meta-LADDER; expanded MIND-META) — not under review.*
 
-📄 Full publication list & citations: [ResearchGate profile](https://www.researchgate.net/profile/Abdelkader-Seif-El-Islem-Rahmani)
+📄 Full publication list & citations: [ResearchGate](https://www.researchgate.net/profile/Abdelkader-Seif-El-Islem-Rahmani) · [Google Scholar](https://scholar.google.com/citations?user=ZxpseiwAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0003-5459-2339)
 
 ---
 
@@ -176,10 +178,10 @@ Claude Code · GitHub Copilot · AI-assisted development · test-driven validati
 
 | Category | Achievement |
 |---|---|
-| 🛡️ Governance | **ISO/IEC 42001 Lead Implementer** (PECB) |
+| 🛡️ Governance | **ISO/IEC 42001 Lead Implementer** (PECB) — Cert ID: 9924748-2026-08 · Issued 2026-08-26 · Valid until 2029-08-25 |
 | 🌱 Programs | **Huawei Seeds for the Future 2024** |
 | 🥉 Hackathons | **2× Hackathon 2nd Place** |
-| 🧠 Research | Published first-author systematic survey in **SN Computer Science** (2026); 7 accepted conference papers; 3 accepted international abstracts |
+| 🧠 Research | Published first-author systematic survey in **SN Computer Science** (2026); 7 published conference papers; 3 accepted international abstracts |
 | 🎓 Academic | PhD candidate & university lecturer (AI, deep learning, data analysis, computer architecture) |
 | ⚙️ Industry | Lead AI Engineer — 70+ production releases at 99.9% uptime (Systelium, France) |
 
